@@ -1,37 +1,37 @@
 import { Facebook, Instagram, Mail, Twitter } from "lucide-react";
 
 export function Footer() {
-return (
+  return (
     <footer className="bg-gray-900 text-white py-12">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
-        <div>
+          <div>
             <div className="flex items-center gap-2 mb-4">
-            <div className="w-10 h-10 bg-[#21D196] rounded-full flex items-center justify-center">
-                <span className="text-xl">🐾</span>
-            </div>
-            <div>
-                <h3 className="font-bold text-lg">VetCare</h3>
-                <p className="text-xs text-gray-400">Clínica Veterinaria</p>
-            </div>
+              <div className="w-10 h-10 bg-[#21D196] rounded-full flex items-center justify-center">
+                <span className="text-xl">🚲</span>
+              </div>
+              <div>
+                <h3 className="font-bold text-lg">LuckyPay</h3>
+                <p className="text-xs text-gray-400">Tienda de Bicicletas</p>
+              </div>
             </div>
             <p className="text-gray-400 text-sm">
-            Cuidando de tus mascotas con amor y profesionalismo desde 2009.
+              Venta y taller de bicicletas con calidad y profesionalismo.
             </p>
-        </div>
+          </div>
 
-        <div>
+          <div>
             <h4 className="mb-4">Enlaces Rápidos</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-            <li>
+              <li>
                 <a
-                href="#inicio"
-                className="hover:text-teal-400 transition-colors"
+                  href="#inicio"
+                  className="hover:text-teal-400 transition-colors"
                 >
-                Inicio
+                  Inicio
                 </a>
-            </li>
-            <li>
+              </li>
+              <li>
                 <a
                   href="#servicios"
                   className="hover:text-teal-400 transition-colors"
@@ -61,10 +61,10 @@ return (
           <div>
             <h4 className="mb-4">Servicios</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li>Consultas Generales</li>
-              <li>Vacunación</li>
-              <li>Cirugía</li>
-              <li>Emergencias 24/7</li>
+              <li>Venta de Bicicletas</li>
+              <li>Mantenimiento</li>
+              <li>Reparación</li>
+              <li>Armado y Calibración</li>
             </ul>
           </div>
 
@@ -101,7 +101,7 @@ return (
 
         <div className="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
           <p>
-            &copy; 2026 VetCare Clínica Veterinaria. Todos los derechos
+            &copy; 2026 LuckyPay Tienda de Bicicletas. Todos los derechos
             reservados.
           </p>
         </div>

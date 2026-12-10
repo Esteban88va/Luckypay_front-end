@@ -16,7 +16,7 @@ export default function Header() {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-2 text-sm">
             <div className="flex items-center gap-2">
               <Phone className="w-4 h-4" />
-              <span>Emergencias 24/7: (555) 123-4567</span>
+              <span>Atención al cliente: (555) 123-4567</span>
             </div>
             <div className="flex items-center gap-2">
               <Clock className="w-4 h-4" />
@@ -30,11 +30,11 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
             <div className="w-10 h-10 bg-[#21D196] rounded-full flex items-center justify-center text-white">
-              <span className="text-xl">🐾</span>
+              <span className="text-xl">🚲</span>
             </div>
             <div>
-              <h1 className="font-bold text-xl text-gray-800">VetCare</h1>
-              <p className="text-xs text-gray-600">Clínica Veterinaria</p>
+              <h1 className="font-bold text-xl text-gray-800">LuckyPay</h1>
+              <p className="text-xs text-gray-600">Tienda de Bicicletas</p>
             </div>
           </div>
           <Menu />

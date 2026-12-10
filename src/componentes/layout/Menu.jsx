@@ -13,7 +13,7 @@ export default function Menu() {
 
         <li>
           <a
-            href="/servicios"
+            href="/#servicios"
             className="text-gray-700 hover:text-[#21D196] transition-colors"
           >
             Servicios
@@ -22,7 +22,7 @@ export default function Menu() {
 
         <li>
           <a
-            href="/equipo"
+            href="/#equipo"
             className="text-gray-700 hover:text-[#21D196] transition-colors"
           >
             Nuestro Equipo
@@ -31,7 +31,7 @@ export default function Menu() {
 
         <li>
           <a
-            href="/contacto"
+            href="/#contacto"
             className="text-gray-700 hover:text-[#21D196] transition-colors"
           >
             Contacto

@@ -1,37 +1,37 @@
 import { Facebook, Instagram, Mail, Twitter } from "lucide-react";
 
 export function Footer() {
-  return (
+return (
     <footer className="bg-gray-900 text-white py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
-          <div>
+        <div>
             <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-[#21D196] rounded-full flex items-center justify-center">
+            <div className="w-10 h-10 bg-[#21D196] rounded-full flex items-center justify-center">
                 <span className="text-xl">🐾</span>
-              </div>
-              <div>
+            </div>
+            <div>
                 <h3 className="font-bold text-lg">VetCare</h3>
                 <p className="text-xs text-gray-400">Clínica Veterinaria</p>
-              </div>
+            </div>
             </div>
             <p className="text-gray-400 text-sm">
-              Cuidando de tus mascotas con amor y profesionalismo desde 2009.
+            Cuidando de tus mascotas con amor y profesionalismo desde 2009.
             </p>
-          </div>
+        </div>
 
-          <div>
+        <div>
             <h4 className="mb-4">Enlaces Rápidos</h4>
             <ul className="space-y-2 text-sm text-gray-400">
-              <li>
+            <li>
                 <a
-                  href="#inicio"
-                  className="hover:text-teal-400 transition-colors"
+                href="#inicio"
+                className="hover:text-teal-400 transition-colors"
                 >
-                  Inicio
+                Inicio
                 </a>
-              </li>
-              <li>
+            </li>
+            <li>
                 <a
                   href="#servicios"
                   className="hover:text-teal-400 transition-colors"
